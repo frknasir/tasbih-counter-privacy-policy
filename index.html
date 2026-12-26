@@ -1,44 +1,85 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policy for Tasbih Counter</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy | Tasbih Counter</title>
+  <meta name="description" content="How Tasbih Counter handles your counts, reminders, purchases and backups, and how to request deletion.">
+  <style>
+    * { box-sizing: border-box }
+    body { margin: 0; background: #f8f7f1; color: #20332b; font: 1.065rem/1.65 system-ui, sans-serif; overflow-wrap: anywhere }
+    main { max-width: 46rem; margin: auto; padding: 2.5rem 5% 5rem; box-sizing: content-box }
+    header { display: flex; align-items: center; gap: .75rem; color: #145c47; font-weight: 700 }
+    h1, h2 { line-height: 1.16; letter-spacing: -.025em; text-wrap: balance }
+    h1 { font: bold clamp(2.35rem, 7vw, 4rem)/1.1 Georgia, serif; margin: 2.5rem 0 .5rem }
+    h2 { font-size: 1.45rem; margin: 0 0 1rem }
+    p { margin: .8rem 0 }
+    .date { color: #51645c; font-size: .95rem }
+    .intro { font-size: 1.2rem; margin: 1.5rem 0 }
+    nav { display: flex; gap: .3rem 1.3rem; flex-wrap: wrap; padding: .8rem 1.25rem; background: #e0eee5; border-radius: 1rem }
+    a { color: #075c45; text-underline-offset: .2em }
+    a:focus-visible { outline: 3px solid #995709; outline-offset: 3px }
+    nav a { padding: .5rem 0; font-weight: 600 }
+    section { padding: 2rem 0 1.25rem; border-bottom: 1px solid #cbd7ce }
+    section:last-of-type { border: none }
+    @media print { nav, footer { display: none } body { background: white } h2 { break-after: avoid } }
+  </style>
 </head>
 <body>
-  <h1>Privacy Policy for Tasbih Counter</h1>
-  <p><strong>Last updated: February 25, 2026</strong></p>
-
-  <h2>Overview</h2>
-  <p>Tasbih Counter ("the App") is a simple prayer counter application. We are committed to protecting your privacy. This policy explains what data the App handles and how.</p>
-
-  <h2>Data We Collect</h2>
-  <p>We do not collect, transmit, or share any personal data. The App does not require an account, internet connection, or any permissions beyond device vibration.</p>
-
-  <h2>Data Stored on Your Device</h2>
-  <p>The App stores the following data locally on your device only:</p>
-  <ul>
-    <li>Your current count</li>
-    <li>Your custom target number</li>
-  </ul>
-  <p>This data never leaves your device. It is stored using your device's local storage and can be cleared at any time by uninstalling the App.</p>
-
-  <h2>Permissions Used</h2>
-  <ul>
-    <li><strong>Vibration</strong> — used to provide haptic feedback when counting and reaching milestones. No data is collected through this permission.</li>
-  </ul>
-
-  <h2>Third-Party Services</h2>
-  <p>The App does not use any third-party analytics, advertising SDKs, crash reporting tools, or tracking services.</p>
-
-  <h2>Children's Privacy</h2>
-  <p>The App does not collect any data from anyone, including children under the age of 13. It is safe for use by all ages.</p>
-
-  <h2>Changes to This Policy</h2>
-  <p>If we make any changes to this privacy policy, we will update the "Last updated" date above. Continued use of the App after changes constitutes acceptance of the updated policy.</p>
-
-  <h2>Contact</h2>
-  <p>If you have any questions about this privacy policy, please contact us at:<br />
-  <a href="mailto:frknasir@icloud.com">frknasir@gmail.com</a></p>
+<main id="top">
+  <header>
+    <svg width="42" height="42" viewBox="0 0 48 48" aria-hidden="true">
+      <circle cx="21" cy="21" r="16" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-dasharray=".2 8.18"/>
+      <path d="M32 32l10 10m-5-5 1 8m-1-8 8 1" stroke="#97621d" stroke-width="3" stroke-linecap="round"/>
+    </svg>
+    Tasbih Counter
+  </header>
+  <h1>Privacy Policy</h1>
+  <p class="date">Updated <time datetime="2026-12-26">26 December 2026</time> · Umar Faruk Nasiru</p>
+  <p class="intro">You can count and read without creating an account. Your dhikr history stays on your device unless you export it or your device backs it up. Purchases and optional online announcements use separate services.</p>
+  <nav aria-label="On this page">
+    <a href="#device">On your device</a>
+    <a href="#purchases">Purchases</a>
+    <a href="#notifications">Notifications</a>
+    <a href="#files">Backups</a>
+    <a href="#contact">Deletion and contact</a>
+  </nav>
+  <section id="device">
+    <h2>What stays on your device</h2>
+    <p>Tasbih Counter saves your counts, targets, custom text, routines, reading progress, activity history and preferences locally. The app uses these details to resume sessions, show statistics and suggest reminders. This information can reveal religious practices. We do not send it to our billing or announcement services.</p>
+    <p>Widgets and notification previews may show details to people who can see your screen. You can hide widget details in Settings and change lock screen previews in your device settings. Sound and vibration provide feedback as you count.</p>
+  </section>
+  <section id="purchases">
+    <h2>Optional purchases and restoration</h2>
+    <p>Where available, Google Play or Apple processes payments for Lifetime Plus and voluntary support. We do not receive your payment card or bank details. The app checks which products are available for your platform and may recheck previous purchases when you open the app, return to it or restore purchases.</p>
+    <p>To verify a purchase, the app sends the product ID, platform, billing environment, restoration status and a purchase token or signed transaction to our Google Cloud Run service over HTTPS. Apple transactions can include a transaction ID. We check the evidence with the store to unlock or restore Plus, confirm contributions, prevent reuse of receipts and handle refunds or revocations.</p>
+    <p>Our Google Cloud Firestore purchase records contain a hashed purchase identifier, product, platform, status and relevant dates. We keep the original receipt out of this ledger. Records have no automatic expiry because we may need to verify lifetime access or detect a previously revoked purchase years later.</p>
+    <p>The device keeps encrypted proof of Plus for offline access and may remember which product is awaiting confirmation. A voluntary contribution grants no additional features.</p>
+  </section>
+  <section id="notifications">
+    <h2>Reminders and announcements</h2>
+    <p>Reminders are optional and scheduled on your device with notification permission. If you enable reminder insights, the app records interactions such as opens, snoozes and subsequent completions locally. Turn off insights to clear these records.</p>
+    <p>Where online announcements are available, subscribing sends a push token that identifies your app installation and eligible delivery times to our notification service. We store them in Firestore and use Expo and Google or Apple push services to deliver app news. Local reminders work without this subscription.</p>
+    <p>Switch off announcements to unsubscribe. If offline, reopen the app online so it can finish removing the token and delivery times from our service. A hashed identifier and delivery timing records may remain temporarily to limit repeat messages. You can also block notifications in device settings.</p>
+  </section>
+  <section id="files">
+    <h2>Backups and reports</h2>
+    <p>You choose where to save or share an encrypted backup and which file to restore. Keep your passphrase safe. PDF activity reports are separate files without the backup’s passphrase protection. Anyone with access to a report may be able to read it.</p>
+    <p>Your device’s backup settings and any storage or sharing service you choose determine how they retain copies. Delete those copies separately if you no longer need them.</p>
+  </section>
+  <section>
+    <h2>Service providers and security</h2>
+    <p>We use the providers described above to operate these features. Hosting providers, including Google Cloud and GitHub Pages when you visit this page, may process IP addresses, timestamps and request information. Operational logs can include the billing operation, environment, result and response time to help us diagnose failures and protect the service.</p>
+    <p>We do not sell your data or use it for targeted advertising. The app is ad-free. If you email us, we use your address and message to respond and keep correspondence as needed to resolve your request.</p>
+  </section>
+  <section id="contact">
+    <h2>Deleting data or asking for help</h2>
+    <p>Clear app storage or delete the app to remove its local data. This does not erase store purchase history, our verification records or previously exported files. Contact the relevant store for requests about its records.</p>
+    <p>For privacy questions or to request access, correction or deletion, email the developer, Umar Faruk Nasiru, at <a href="mailto:frknasir@gmail.com">frknasir@gmail.com</a>. Parents and guardians can also contact us about a child’s information. Tell us which feature is involved. Please do not send payment credentials, purchase tokens or backup passphrases.</p>
+    <p>We may ask for information to verify your request. Some records may need to remain to prevent fraud, protect purchase rights or meet legal obligations. Deleted records may remain in scheduled database backups for up to 28 days as backups rotate.</p>
+    <p>We will update this page and its date when our practices change.</p>
+  </section>
+  <footer><a href="#top">Back to top</a></footer>
+</main>
 </body>
 </html>
